@@ -1,0 +1,204 @@
+
+/* COLORES PRINCIPALES */
+:root {
+    --vino: #801b35;
+    --rojo: #a52a42;
+    --crema: #fff1df;
+    --fondo: #fffaf5;
+    --verde: #52734d;
+}
+
+/* ESTILOS GENERALES */
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--fondo);
+    color: #333333;
+    margin: 0;
+}
+
+/* ENCABEZADO */
+.encabezado {
+    background-color: var(--vino);
+    color: white;
+    padding: 25px 15px;
+}
+
+.encabezado h1 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.encabezado p {
+    margin-bottom: 0;
+}
+
+.logo {
+    width: 105px;
+    height: auto;
+}
+
+/* MENU */
+.navbar {
+    background-color: var(--rojo);
+}
+
+.navbar-brand,
+.navbar .nav-link {
+    color: white !important;
+    font-weight: bold;
+}
+
+.navbar .nav-link:hover {
+    color: var(--crema) !important;
+}
+
+/* SECCIONES */
+section {
+    scroll-margin-top: 70px;
+}
+
+.seccion-clara {
+    background-color: var(--crema);
+}
+
+.titulo-principal {
+    color: var(--vino);
+    font-size: 34px;
+    font-weight: bold;
+}
+
+.titulo-seccion {
+    color: var(--vino);
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.etiqueta {
+    background-color: var(--vino);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* IMAGENES */
+.imagen-principal {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.imagen-canasta {
+    max-width: 300px;
+}
+
+/* TARJETAS */
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-title {
+    color: var(--vino);
+    font-weight: bold;
+}
+
+/* MARCAS */
+.marca {
+    background-color: white;
+    border: 1px solid #ead5d5;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 8px;
+    color: var(--vino);
+}
+
+/* PROMOCION */
+.promocion {
+    background-color: #f3e1d5;
+    border-left: 6px solid var(--vino);
+    padding: 35px 20px;
+    border-radius: 12px;
+}
+
+.promocion h2 {
+    color: var(--vino);
+    font-weight: bold;
+}
+
+/* BOTONES */
+.btn-vino {
+    background-color: var(--vino);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 7px;
+}
+
+.btn-vino:hover {
+    background-color: var(--rojo);
+    color: white;
+}
+
+/* FORMULARIO */
+.form-control {
+    border: 1px solid #c9a5aa;
+    border-radius: 7px;
+}
+
+.form-control:focus {
+    border-color: var(--vino);
+    box-shadow: 0 0 5px rgba(128, 27, 53, 0.25);
+}
+
+/* PIE DE PAGINA */
+.pie-pagina {
+    background-color: var(--vino);
+    color: white;
+    padding: 30px 15px;
+}
+
+.pie-pagina h3 {
+    font-weight: bold;
+}
+
+/* DISEÑO RESPONSIVO */
+@media (max-width: 768px) {
+
+    .encabezado h1 {
+        font-size: 25px;
+    }
+
+    .titulo-principal {
+        font-size: 27px;
+    }
+
+    .imagen-principal {
+        height: 250px;
+    }
+
+    .card img {
+        height: 190px;
+    }
+
+    .marca {
+        margin: 5px 0;
+    }
+}
